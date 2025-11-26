@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" fill="none">
+  <rect width="1280" height="720" fill="#F5F7FB"/>
+  <rect x="0" y="0" width="240" height="720" fill="#111827"/>
+  <text x="32" y="60" fill="#FFFFFF" font-family="Arial" font-size="22" font-weight="bold">Servicios</text>
+  <text x="32" y="110" fill="#E5E7EB" font-family="Arial" font-size="16">Dashboard</text>
+  <text x="32" y="150" fill="#E5E7EB" font-family="Arial" font-size="16">Citas</text>
+  <text x="32" y="190" fill="#E5E7EB" font-family="Arial" font-size="16">Pagos</text>
+  <text x="32" y="230" fill="#E5E7EB" font-family="Arial" font-size="16" font-weight="bold">Servicios</text>
+  <rect x="260" y="32" width="980" height="80" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <text x="290" y="80" fill="#0F172A" font-family="Arial" font-size="22" font-weight="bold">Catálogo de servicios</text>
+  <rect x="260" y="132" width="980" height="80" rx="12" fill="#F8FAFC" stroke="#E5E7EB"/>
+  <text x="290" y="178" fill="#0F172A" font-family="Arial" font-size="16">Filtros: Categoría | Duración | Especialista | Precio</text>
+  <rect x="260" y="232" width="980" height="390" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <text x="290" y="270" fill="#0F172A" font-family="Arial" font-size="16" font-weight="bold">Lista de servicios</text>
+  <rect x="290" y="300" width="920" height="70" rx="10" fill="#ECFEFF" stroke="#67E8F9"/>
+  <text x="310" y="330" fill="#0F172A" font-family="Arial" font-size="15">Uñas en gel · 60 min · $700 MXN · Sofía, Laura · Activo</text>
+  <rect x="290" y="380" width="920" height="70" rx="10" fill="#DCFCE7" stroke="#86EFAC"/>
+  <text x="310" y="410" fill="#0F172A" font-family="Arial" font-size="15">Facial hidratante · 45 min · $950 MXN · Laura · Activo</text>
+  <rect x="290" y="460" width="920" height="70" rx="10" fill="#FFF7ED" stroke="#FDBA74"/>
+  <text x="310" y="490" fill="#0F172A" font-family="Arial" font-size="15">Depilación cera tibia · 30 min · $480 MXN · Andrea · Pausado</text>
+  <rect x="260" y="640" width="240" height="40" rx="10" fill="#111827"/>
+  <text x="300" y="666" fill="#FFFFFF" font-family="Arial" font-size="16" font-weight="bold">Nuevo servicio</text>
+</svg>
